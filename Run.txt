@@ -1,0 +1,14 @@
+طريقة التشغيل السريعة من الطرفية:
+
+لو عايز المجلد يتعمل تلقائياً جنب ملف القائمة بنفس اسمه:
+
+PowerShell: .\list2dir-seq.ps1 -ListFile "H:\...\my_list.txt"
+
+Python: python .\list2dir-seq.py "H:\...\my_list.txt"
+
+لو عايز تحدد مجلد وجهة معين:
+
+PowerShell: .\list2dir-seq.ps1 -ListFile "H:\...\my_list.txt" -DestDir "D:\Target"
+
+Python: python .\list2dir-seq.py "H:\...\my_list.txt" "D:\Target"
+
